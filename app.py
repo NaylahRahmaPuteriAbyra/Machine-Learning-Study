@@ -58,18 +58,15 @@ print("Library berhasil di-import.")
 """
 
 # Memuat 9 file CSV Brazilian E-Commerce Public Dataset by Olist
-#customers = pd.read_csv("olist_customers_dataset.csv")
-#geolocation = pd.read_csv("olist_geolocation_dataset.csv")
-#order_items = pd.read_csv("olist_order_items_dataset.csv")
-#payments = pd.read_csv("olist_order_payments_dataset.csv")
-#reviews = pd.read_csv("olist_order_reviews_dataset.csv")
-#orders = pd.read_csv("olist_orders_dataset.csv")
-#products = pd.read_csv("olist_products_dataset.csv")
-#sellers = pd.read_csv("olist_sellers_dataset.csv")
-#category_translation = pd.read_csv("product_category_name_translation.csv")
-# Memuat 9 file CSV Brazilian E-Commerce Public Dataset by Olist dinonaktifkan di versi cloud
-# karena file CSV mentah tidak diunggah ke repository GitHub.
-DATA_AVAILABLE = False
+customers = pd.read_csv("olist_customers_dataset.csv")
+geolocation = pd.read_csv("olist_geolocation_dataset.csv")
+order_items = pd.read_csv("olist_order_items_dataset.csv")
+payments = pd.read_csv("olist_order_payments_dataset.csv")
+reviews = pd.read_csv("olist_order_reviews_dataset.csv")
+orders = pd.read_csv("olist_orders_dataset.csv")
+products = pd.read_csv("olist_products_dataset.csv")
+sellers = pd.read_csv("olist_sellers_dataset.csv")
+category_translation = pd.read_csv("product_category_name_translation.csv")
 
 tables = {
     "customers": customers,
